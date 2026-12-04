@@ -39,12 +39,12 @@ git push origin main
 
 ```sh
 git add -A
-git commit -m "release: v1.0.1"
-git tag v1.0.1
+git commit -m "release: v2.0.1"
+git tag v2.0.1
 git push origin main --tags
 ```
 
-3. `Publish to npm` workflow 自动执行 `npm publish --access public --provenance`。
+3. `Publish to npm` workflow 自动执行 `npm publish --access public --provenance`。tag 名必须与 `bundle/package.json` 的 `version` 完全一致（workflow 会先校验再发布）。
 4. 也可本地手动发布：`cd bundle && npm publish --access public --registry https://registry.npmjs.org`（本机 npm 指向国内镜像时，不加 `--registry` 会发布失败）。
 
 ## 5. 验证更新链路
