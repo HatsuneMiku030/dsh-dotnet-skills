@@ -1,6 +1,6 @@
 {
   "name": "@hatsunemiku030/dsh-dotnet-skills",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Installs the .NET team's agent skills (github.com/dotnet/skills) as ordinary DeepSeek Harness skills, with a manager page in the sidebar.",
   "type": "module",
   "exports": {
