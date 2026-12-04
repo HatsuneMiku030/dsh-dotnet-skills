@@ -6,8 +6,8 @@ Harness, and manages them from a page in the sidebar.
 
 ## Installing
 
-- **npm package (recommended)**: **Plugins → Add plugin** and enter `@your-scope/dsh-dotnet-skills`, or run
-  `dsh plugin --profile desktop add @your-scope/dsh-dotnet-skills`. Enable the row and
+- **npm package (recommended)**: **Plugins → Add plugin** and enter `@hatsunemiku030/dsh-dotnet-skills`, or run
+  `dsh plugin --profile desktop add @hatsunemiku030/dsh-dotnet-skills`. Enable the row and
   refresh the page.
 - **from a checkout or a release zip**: **Plugins → Add plugin → the `bundle` folder**. A local
   install links the checkout, so keep the folder where it is.

@@ -4,7 +4,7 @@
 // 页面自己不做主题判断：这里把当前配色和 DSH 的设计 token 通过 postMessage 发进去，
 // 页面据此渲染明暗两套样式，切换主题时再发一次。
 window.__ModuleLoader__.load({
-  id: '@your-scope/dsh-dotnet-skills',
+  id: '@hatsunemiku030/dsh-dotnet-skills',
   factory: (require) => {
     var module = { exports: {} }
     var exports = module.exports

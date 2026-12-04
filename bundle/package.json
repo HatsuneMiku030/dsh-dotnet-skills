@@ -1,5 +1,5 @@
 {
-  "name": "@your-scope/dsh-dotnet-skills",
+  "name": "@hatsunemiku030/dsh-dotnet-skills",
   "version": "2.0.0",
   "description": "Installs the .NET team's agent skills (github.com/dotnet/skills) as ordinary DeepSeek Harness skills, with a manager page in the sidebar.",
   "type": "module",
@@ -33,15 +33,15 @@
     }
   },
   "license": "MIT",
-  "author": "your-name",
+  "author": "HatsuneMiku030",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-name/dsh-dotnet-skills.git",
+    "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills.git",
     "directory": "bundle"
   },
-  "homepage": "https://github.com/your-name/dsh-dotnet-skills#readme",
+  "homepage": "https://github.com/HatsuneMiku030/dsh-dotnet-skills#readme",
   "bugs": {
-    "url": "https://github.com/your-name/dsh-dotnet-skills/issues"
+    "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills/issues"
   },
   "keywords": [
     "deepseek-harness",

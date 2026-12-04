@@ -25,13 +25,13 @@ Installs the .NET team agent skills from github.com/dotnet/skills as ordinary sk
 在 DeepSeek Harness 的 **插件 → 添加插件** 中输入包名：
 
 ```text
-@your-scope/dsh-dotnet-skills
+@hatsunemiku030/dsh-dotnet-skills
 ```
 
 或者命令行：
 
 ```sh
-dsh plugin --profile desktop add @your-scope/dsh-dotnet-skills
+dsh plugin --profile desktop add @hatsunemiku030/dsh-dotnet-skills
 ```
 
 安装后在插件列表打开对应开关；之后每次发版，插件页的 **刷新** 会显示 **Update available**，点 **Update** 即可升级。
@@ -39,7 +39,7 @@ dsh plugin --profile desktop add @your-scope/dsh-dotnet-skills
 ### 从源码 / 本地目录
 
 ```sh
-git clone https://github.com/your-name/dsh-dotnet-skills.git
+git clone https://github.com/HatsuneMiku030/dsh-dotnet-skills.git
 dsh plugin --profile desktop add ./dsh-dotnet-skills/bundle
 ```
 

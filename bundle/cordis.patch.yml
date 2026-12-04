@@ -2,5 +2,5 @@
 # provider over the dotnet/skills checkout, plus the tool that updates it.
 - insert:
     - id: dotnet-skills
-      name: '@your-scope/dsh-dotnet-skills'
+      name: '@hatsunemiku030/dsh-dotnet-skills'
       config: {}

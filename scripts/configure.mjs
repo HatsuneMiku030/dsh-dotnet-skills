@@ -59,11 +59,15 @@ let client = fs.readFileSync(clientPath, 'utf8')
 client = client.replace(/(window\.__ModuleLoader__\.load\(\{\s*\n\s*id:\s*')[^']*(')/, (_match, head, tail) => head + nextName + tail)
 fs.writeFileSync(clientPath, client)
 
-const readmePath = path.join(root, 'README.md')
-let readme = fs.readFileSync(readmePath, 'utf8')
-readme = readme.replaceAll('@your-scope/' + base, nextName)
-if (github !== undefined) readme = readme.replaceAll('your-name/' + repoName, github + '/' + repoName)
-fs.writeFileSync(readmePath, readme)
+// Both READMEs: the repository one and the one npm renders for the bundle.
+function rewriteReadme(readmePath) {
+  let readme = fs.readFileSync(readmePath, 'utf8')
+  readme = readme.replaceAll('@your-scope/' + base, nextName)
+  if (github !== undefined) readme = readme.replaceAll('your-name/' + repoName, github + '/' + repoName)
+  fs.writeFileSync(readmePath, readme)
+}
+rewriteReadme(path.join(root, 'README.md'))
+rewriteReadme(path.join(bundle, 'README.md'))
 
 console.log('package name:', nextName)
 console.log('release row name:', nextName)

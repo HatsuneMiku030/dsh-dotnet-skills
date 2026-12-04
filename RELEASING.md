@@ -1,8 +1,8 @@
 # 发布说明
 
-## 1. 一次性改名（scope / GitHub）
+## 1. 一次性改名（已完成）
 
-仓库里用占位符 `@your-scope` 和 `your-name`。执行：
+仓库已经指向 `@hatsunemiku030` 和 `HatsuneMiku030`。以后要换 scope 或 GitHub 账号，重跑：
 
 ```sh
 node scripts/configure.mjs --scope @你的npm用户名 --github 你的GitHub用户名
@@ -13,7 +13,7 @@ node scripts/configure.mjs --scope @你的npm用户名 --github 你的GitHub用�
 - `bundle/package.json` 的 `name`（以及 repository / homepage / bugs / author）
 - `bundle/cordis.patch.yml` 里插件行的 `name`
 - `bundle/client.js` 里 `window.__ModuleLoader__.load({ id })`
-- `README.md` 里的包名与仓库地址
+- `README.md` 与 `bundle/README.md` 里的包名与仓库地址（`bundle/README.md` 就是 npm 页面上显示的那份）
 
 检查 `git diff` 后提交。**三处名称必须一致**，否则 DSH 找不到模块。
 
