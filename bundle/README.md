@@ -4,6 +4,12 @@ Installs the .NET team's agent skills from
 [github.com/dotnet/skills](https://github.com/dotnet/skills) into DeepSeek
 Harness, and manages them from a page in the sidebar.
 
+## Screenshots
+
+![侧栏管理页：上游分组、安装状态与一键更新](https://raw.githubusercontent.com/HatsuneMiku030/dsh-dotnet-skills/main/docs/manager-page.png)
+
+![分组展开后的子技能列表（中文说明 + English 原文）](https://raw.githubusercontent.com/HatsuneMiku030/dsh-dotnet-skills/main/docs/manager-skills.png)
+
 ## Installing
 
 - **npm package (recommended)**: **Plugins → Add plugin** and enter `@hatsunemiku030/dsh-dotnet-skills`, or run

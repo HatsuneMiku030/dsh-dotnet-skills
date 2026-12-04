@@ -17,16 +17,17 @@ node scripts/configure.mjs --scope @你的npm用户名 --github 你的GitHub用�
 
 检查 `git diff` 后提交。**三处名称必须一致**，否则 DSH 找不到模块。
 
-## 2. 建 GitHub 仓库并推送
+## 2. GitHub 仓库（已完成）
+
+`origin` 已指向 `https://github.com/HatsuneMiku030/dsh-dotnet-skills.git`，`main` 已推送，仓库为公开状态。
 
 ```sh
-git remote add origin https://github.com/你的用户名/dsh-dotnet-skills.git
-git push -u origin main
+git push origin main
 ```
 
-## 3. 配置 npm
+## 3. 配置 npm（待做）
 
-1. 注册/登录 npmjs.com；scoped 包需要创建或加入一个 organization（公开包免费）。
+1. 在 npmjs.com 注册用户 **`hatsunemiku030`**（scope 就是用户名，公开包免费，不需要建 organization）。
 2. 打开账号的 **Two-factor authentication**（免费，TOTP 应用即可）。
 3. 生成 **Automation** 类型的 npm token。
 4. GitHub 仓库 **Settings → Secrets and variables → Actions** 新建 `NPM_TOKEN`。
@@ -44,7 +45,7 @@ git push origin main --tags
 ```
 
 3. `Publish to npm` workflow 自动执行 `npm publish --access public --provenance`。
-4. 也可本地手动发布：`cd bundle && npm publish --access public`。
+4. 也可本地手动发布：`cd bundle && npm publish --access public --registry https://registry.npmjs.org`（本机 npm 指向国内镜像时，不加 `--registry` 会发布失败）。
 
 ## 5. 验证更新链路
 
@@ -55,3 +56,4 @@ git push origin main --tags
 - npm 公开包免费；不要设成私有（私有包需要付费）。
 - `engines.dsh` 现在是 `>=0.2.0-0 <0.3.0-0`，用于包含 0.2.x 预发布版；升级 DSH 大版本前先验证再放宽。
 - 已发布的 npm 版本不能删除，只能 deprecate；打 tag 前先 `npm run pack:check` 确认内容。
+- 每次 push 到 `main`，`.github/workflows/ci.yml` 会跑测试；发布 workflow 只在推 `v*` tag 时触发。
