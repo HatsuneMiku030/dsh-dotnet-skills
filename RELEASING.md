@@ -25,12 +25,15 @@ node scripts/configure.mjs --scope @你的npm用户名 --github 你的GitHub用�
 git push origin main
 ```
 
-## 3. 配置 npm（待做）
+## 3. 配置 npm（已完成）
 
-1. 在 npmjs.com 注册用户 **`hatsunemiku030`**（scope 就是用户名，公开包免费，不需要建 organization）。
-2. 打开账号的 **Two-factor authentication**（免费，TOTP 应用即可）。
-3. 生成 **Automation** 类型的 npm token。
-4. GitHub 仓库 **Settings → Secrets and variables → Actions** 新建 `NPM_TOKEN`。
+账号 **`hatsunemiku030`** 已开 2FA，两个仓库的 Actions secret `NPM_TOKEN` 已配置。
+首个公开版本：**2.0.1**（2026-12-04 经 GitHub Actions 发布，带 SLSA provenance）。
+
+创建 granular token 时，`Permissions` 必须选 **Read and write (publish and stage)**：
+
+- 选成 **Read and write (stage only)** 会被 npm 强制走暂存，`npm publish` 直接报 `E_STAGE_REQUIRED`
+- 必须勾选 **Bypass two-factor authentication (2FA)**，否则 CI 里发布会被 403 拦下
 
 ## 4. 发布新版本
 
