@@ -1,0 +1,57 @@
+# 发布说明
+
+## 1. 一次性改名（scope / GitHub）
+
+仓库里用占位符 `@your-scope` 和 `your-name`。执行：
+
+```sh
+node scripts/configure.mjs --scope @你的npm用户名 --github 你的GitHub用户名
+```
+
+它会同步修改：
+
+- `bundle/package.json` 的 `name`（以及 repository / homepage / bugs / author）
+- `bundle/cordis.patch.yml` 里插件行的 `name`
+- `bundle/client.js` 里 `window.__ModuleLoader__.load({ id })`
+- `README.md` 里的包名与仓库地址
+
+检查 `git diff` 后提交。**三处名称必须一致**，否则 DSH 找不到模块。
+
+## 2. 建 GitHub 仓库并推送
+
+```sh
+git remote add origin https://github.com/你的用户名/dsh-dotnet-skills.git
+git push -u origin main
+```
+
+## 3. 配置 npm
+
+1. 注册/登录 npmjs.com；scoped 包需要创建或加入一个 organization（公开包免费）。
+2. 打开账号的 **Two-factor authentication**（免费，TOTP 应用即可）。
+3. 生成 **Automation** 类型的 npm token。
+4. GitHub 仓库 **Settings → Secrets and variables → Actions** 新建 `NPM_TOKEN`。
+
+## 4. 发布新版本
+
+1. 改 `bundle/package.json` 的 `version`（语义化版本）。
+2. 提交、打 tag、推送：
+
+```sh
+git add -A
+git commit -m "release: v1.0.1"
+git tag v1.0.1
+git push origin main --tags
+```
+
+3. `Publish to npm` workflow 自动执行 `npm publish --access public --provenance`。
+4. 也可本地手动发布：`cd bundle && npm publish --access public`。
+
+## 5. 验证更新链路
+
+在一台没装过本地 link 版本的 DSH 上：插件页输包名安装 → 插件页刷新应显示已安装 → 发布 patch 版本后再刷新，应出现 **Update available** → 点更新并确认页面与选择器正常。
+
+## 注意
+
+- npm 公开包免费；不要设成私有（私有包需要付费）。
+- `engines.dsh` 现在是 `>=0.2.0-0 <0.3.0-0`，用于包含 0.2.x 预发布版；升级 DSH 大版本前先验证再放宽。
+- 已发布的 npm 版本不能删除，只能 deprecate；打 tag 前先 `npm run pack:check` 确认内容。

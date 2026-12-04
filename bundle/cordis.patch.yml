@@ -1,0 +1,6 @@
+# Inserts the .NET skill layer: one Host plugin that registers a global skill
+# provider over the dotnet/skills checkout, plus the tool that updates it.
+- insert:
+    - id: dotnet-skills
+      name: '@your-scope/dsh-dotnet-skills'
+      config: {}

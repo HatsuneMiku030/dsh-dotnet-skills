@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>dotnet skills</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M18 8 30 14 18 20 6 14Z' fill='%234C5BD4'/%3E%3Cpath d='M18 17 30 23 18 29 6 23Z' fill='%2392A0EC'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <div class="header-copy">
+        <h1 class="page-title">dotnet skills</h1>
+        <p class="subtitle" id="subtitle"></p>
+        <div class="source-line" id="source-line"></div>
+      </div>
+      <div class="header-actions" id="header-actions"></div>
+    </header>
+
+    <div id="error-slot"></div>
+
+    <section class="summary" id="summary" aria-label="Summary" hidden></section>
+
+    <section class="panel" aria-labelledby="list-title">
+      <div class="panel-head">
+        <h2 class="panel-title" id="list-title">Plugins</h2>
+        <span class="panel-count" id="list-count"></span>
+      </div>
+      <div class="plugin-list" id="plugin-list" aria-busy="true"></div>
+    </section>
+
+    <footer class="page-footer" id="footer" hidden></footer>
+    <div class="status" id="status" role="status" aria-live="polite" hidden></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

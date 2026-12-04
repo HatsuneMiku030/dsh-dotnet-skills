@@ -1,0 +1,183 @@
+{
+  "note": "Curated Chinese glosses for the dotnet/skills catalog. Keyed by upstream id, so they survive commits that do not rename anything. A missing entry falls back to the upstream English text.",
+  "groups": {
+    "dotnet": {
+      "label": ".NET 核心",
+      "description": "C# 与 .NET 开发的核心技能：专家路由、无行为变更重构、破坏性变更评估、MSBuild 与本地 SDK。"
+    },
+    "dotnet-advanced": {
+      "label": "进阶用法",
+      "description": "核心插件之外的进阶场景：文件式 C# 脚本、P/Invoke 原生互操作、SIMD 向量化、NuGet 可信发布。"
+    },
+    "dotnet-ai": {
+      "label": "AI 与 ML",
+      "description": ".NET 的 AI/ML 技术选型与落地：LLM 集成、Agent 工作流、RAG 管线、MCP 与 ML.NET。"
+    },
+    "dotnet-aspnetcore": {
+      "label": "ASP.NET Core",
+      "description": "ASP.NET Core Web 开发：中间件、端点、实时通信与 API 设计约定。"
+    },
+    "dotnet-blazor": {
+      "label": "Blazor",
+      "description": "Blazor 开发：组件编写、交互性、渲染模式、鉴权、表单与前后端数据流。"
+    },
+    "dotnet-data": {
+      "label": "数据与 EF Core",
+      "description": ".NET 数据访问与 Entity Framework Core：查询优化、数据建模与仓储审查。"
+    },
+    "dotnet-diag": {
+      "label": "诊断与性能",
+      "description": ".NET 性能排查、调试与线上事故分析：trace、dump、崩溃符号化与基准测试。"
+    },
+    "dotnet-experimental": {
+      "label": "实验特性",
+      "description": "仍在评估中的实验性技能，可能随时变更或转为正式插件，谨慎用于生产。"
+    },
+    "dotnet-maui": {
+      "label": ".NET MAUI",
+      "description": ".NET MAUI 开发：环境搭建、诊断、导航、数据绑定、依赖注入、布局与主题。"
+    },
+    "dotnet-msbuild": {
+      "label": "MSBuild 构建",
+      "description": "MSBuild 与 .NET 构建全解：失败定位、性能优化、代码质量与工程现代化。"
+    },
+    "dotnet-nuget": {
+      "label": "NuGet 包管理",
+      "description": "NuGet 与 .NET 包管理：依赖治理与版本现代化。"
+    },
+    "dotnet-template-engine": {
+      "label": "模板引擎",
+      "description": ".NET 模板引擎：模板发现、项目脚手架生成与自定义模板编写校验。"
+    },
+    "dotnet-test": {
+      "label": "测试",
+      "description": "运行、生成、分析并改进 .NET 测试：执行、筛选、平台识别、覆盖率与 MSTest 工作流。"
+    },
+    "dotnet-test-migration": {
+      "label": "测试迁移",
+      "description": "迁移 .NET 测试框架与平台：MSTest 与 xUnit 版本升级、xUnit 转 MSTest、VSTest 转 MTP。"
+    },
+    "dotnet-upgrade": {
+      "label": "版本升级",
+      "description": "跨框架版本、语言特性与兼容目标迁移升级 .NET 项目。"
+    },
+    "dotnet-winforms": {
+      "label": "WinForms",
+      "description": "Windows Forms 开发：项目搭建、界面设计、数据绑定、无障碍与现代化实践。"
+    },
+    "dotnet11": {
+      "label": ".NET 11",
+      "description": ".NET 11 新增 API 与语言特性：进程控制 API、System.Text.Json 命名策略等。"
+    }
+  },
+  "skills": {
+    "csharp-expert": "把 C# 和 .NET 请求路由到合适的已安装专家技能或最小可用的 dotnet/skills 插件。",
+    "csharp-refactoring": "在不改变行为的前提下重构、重命名、拆分或合并 C# 代码，并留意生成代码与条件编译的隐患。",
+    "dotnet-breaking-changes": "在改动无法掌控调用方的 .NET 公开 API 前，评估签名、可空性和可见性等改动是否会破坏兼容性。",
+    "msbuild": "审查和修复 MSBuild 项目文件、导入钩子与增量生成问题，并用 .binlog 复现和分析构建。不适用于已是 SDK 风格项目的现代化改造，或框架与 API 的升级迁移计划。",
+    "setup-local-sdk": "在本机安装指定版本的 .NET SDK，用于预览版测试、版本固定和可复现的团队环境，不改动系统安装。",
+    "csharp-scripts": "用 .NET CLI 直接运行单文件或多文件的 C# 脚本，无需创建项目，适合语言与 API 实验。",
+    "dotnet-pinvoke": "从 .NET 正确调用 C/C++ 原生库，处理 P/Invoke 声明、字符串封送、内存生命周期和跨平台差异。",
+    "nuget-trusted-publishing": "在 GitHub Actions 仓库配置 NuGet 可信发布，用 OIDC 短期令牌替代长期 API 密钥。",
+    "vectorization": "设计和审查 .NET 中的 SIMD 代码，用 Vector 类型或硬件内建指令向量化标量循环并保证正确性。",
+    "technology-selection": "为 .NET 8+ 应用选择并实现 AI 与 ML 功能，涵盖 ML.NET、LLM 集成、RAG 管道和本地推理。",
+    "convert-blazor-server-to-webapp": "把 .NET 8 之前的 Blazor Server 应用迁移为 Blazor Web App，改用新的组件宿主与脚本模型。",
+    "dotnet-webapi": "创建和修改 ASP.NET Core Web API 端点，遵循正确的 HTTP 语义、OpenAPI 元数据和错误处理。",
+    "author-component": "编写和审查 Blazor 组件的参数、事件回调、生命周期、异步模式和 CSS 隔离等结构。不适用于新建项目（create-blazor-project）、JS 互操作（use-js-interop）、表单（collect-user-input）或预渲染。",
+    "collect-user-input": "在 Blazor 中构建表单、数据校验和输入绑定，覆盖 EditForm、验证组件与 SSR 表单模式。不适用于项目脚手架（create-blazor-project）或预渲染问题（support-prerendering）。",
+    "configure-auth": "按应用渲染模式为 Blazor Web App 添加认证与授权，处理 AuthorizeView、策略和登录状态。不适用于常规组件编写（author-component）；非鉴权的级联状态走 coordinate-components。",
+    "coordinate-components": "在无直接父子关系的 Blazor 组件间共享状态，使用级联值、作用域服务或 DI 级联源。不适用于父子参数与事件回调（author-component）或跨渲染模式的状态持久化（support-prerendering）。",
+    "create-blazor-project": "用 Blazor 新建 ASP.NET Core Web 应用，选择静态或交互式渲染模式与初始项目结构。不适用于给已有项目加功能或组件编写（author-component）。",
+    "fetch-and-send-data": "在 Blazor 组件中调用 API 加载和提交数据，处理加载与错误状态以及 HttpClient 注册。不适用于表单校验（collect-user-input）或项目脚手架（create-blazor-project）。",
+    "plan-ui-change": "把复杂的 Blazor 页面拆解为多个职责单一的组件，规划布局分区、父子关系和数据流。不适用于新建项目（create-blazor-project）或实现单个组件（author-component）。",
+    "support-prerendering": "让交互式 Blazor 组件与预渲染正确配合，解决重复加载、状态丢失和 UI 闪烁问题。不适用于选择渲染模式（create-blazor-project）或常规组件编写（author-component）。",
+    "use-igniteui-blazor": "在 Blazor 应用中安装和配置 Ignite UI for Blazor Lite 组件，注册服务并接入主题样式。不适用于不带 Ignite UI 的组件编写、渲染模式选型（create-blazor-project）或鉴权（configure-auth）。",
+    "use-js-interop": "在 Blazor 组件中实现 JavaScript 互操作，管理 IJSRuntime、对象引用生命周期和模块调用。不适用于不需要 JS 的常规组件编写（author-component）或表单（collect-user-input）。",
+    "create-datadriven-aspnetcore": "不用 CLI 生成工具，手写 ASP.NET Core 的 CRUD 页面、视图和最小 API 端点，对接 EF Core。",
+    "optimizing-ef-core-queries": "审查并优化 EF Core 数据访问中的慢查询、多余往返、隐藏保存和结果跟踪开销。",
+    "analyzing-dotnet-performance": "扫描 .NET 代码中的异步、内存、字符串、集合和 LINQ 等性能反模式，并分级标注严重程度。",
+    "android-tombstone-symbolication": "符号化 Android tombstone 中的 .NET 运行时帧，下载调试符号并还原函数名和源码行号。",
+    "apple-crash-symbolication": "符号化 Apple 平台 .ips 崩溃日志中的 .NET 运行时帧，借助 dSYM 还原函数名和源码行号。",
+    "clr-activation-debugging": "借助 CLRLoad 激活日志，排查 .NET Framework 运行时选错、加载失败和 FOD 弹窗异常。",
+    "dotnet-trace-collect": "指导在不同环境下选择合适的诊断工具，采集 .NET 生产环境性能问题所需的跟踪数据。",
+    "dump-collect": "为现代 .NET 应用配置并采集崩溃转储，覆盖 CoreCLR、NativeAOT、容器和运行中的进程。",
+    "microbenchmarking": "用 BenchmarkDotNet 设计、配置和运行 .NET 微基准测试，对比不同实现的实际性能差异。",
+    "exp-mock-usage-analysis": "追踪 .NET 测试中每个 mock 在产线代码里的执行路径，找出无用、冗余或可替换的 mock。",
+    "exp-test-maintainability": "发现 .NET 测试套件中的重复样板、复制粘贴用例和结构问题，并给出具体的重构建议。",
+    "dotnet-maui-doctor": "诊断 .NET MAUI 开发环境问题，校验 SDK、workload、JDK、Android SDK 与 Xcode 的版本要求。",
+    "maui-app-lifecycle": "说明 .NET MAUI 应用与窗口的生命周期状态、平台映射以及状态保存与恢复的常见做法。",
+    "maui-collectionview": "在 .NET MAUI 中用 CollectionView 展示可滚动数据，涵盖布局、分组、选择和加载更多。不适用于没有滚动数据的简单静态布局，也不适用于非 MAUI 的列表控件。",
+    "maui-data-binding": "为 MAUI 的 XAML 与 C# 数据绑定提供指导，涵盖编译绑定、值转换器与 MVVM 实践。不适用于 CollectionView 布局（maui-collectionview）、Shell 传参（maui-shell-navigation）或依赖注入。",
+    "maui-dependency-injection": "在 MAUI 应用中配置依赖注入，包括服务注册、生命周期选择、构造函数注入与可测试性模式。",
+    "maui-safe-area": "为 .NET 10+ 的 MAUI 应用处理安全区与边到边布局，涵盖键盘避让与平台差异。",
+    "maui-shell-navigation": "在 MAUI 应用中使用 Shell 导航，涵盖 AppShell 结构、路由传参、标签页与浮动菜单。不适用于页面数据绑定（maui-data-binding）或依赖注入配置（maui-dependency-injection）。",
+    "maui-theming": "为 MAUI 应用做主题，涵盖深浅色模式切换、AppThemeBinding、动态资源与系统主题检测。",
+    "binlog-failure-analysis": "分析 MSBuild 二进制日志以定位构建失败，追踪多项目级联错误与目标执行顺序。",
+    "binlog-generation": "为构建诊断生成 MSBuild 二进制日志，在 dotnet 构建命令中加 /bl 参数记录完整执行轨迹。",
+    "build-parallelism": "分析解决方案中多个项目间的 MSBuild 调度，排查空闲节点、-m 不扩展与串行关键路径。不适用于重复执行与竞争（find-repeated-work-within-one-build）或非 MSBuild 构建。",
+    "build-perf-baseline": "在优化前建立 MSBuild 与 .NET 构建基线，测量冷、热、增量与无操作构建并做前后对比。不适用于已定位的瓶颈（build-perf-diagnostics）或重复还原（eliminate-redundant-restores）。",
+    "build-perf-diagnostics": "根据 binlog 时间线与性能摘要定位 MSBuild 瓶颈，例如 RAR 偏慢、分析器耗时过高。不适用于单次构建内重复（find-repeated-work-within-one-build）、增量构建（incremental-build）或并行度（build-parallelism）。",
+    "check-bin-obj-clash": "排查不同项目或属性、目标框架变体之间 bin 与 obj 输出路径冲突导致的文件覆盖或占用错误。不适用于重复执行与竞争（find-repeated-work-within-one-build），也不适用于单实例构建。",
+    "copy-to-output-directory": "选择 MSBuild 复制到输出目录的模式，去掉每次构建都复制的性能开销。",
+    "directory-build-organization": "在多个项目重复 MSBuild 策略、目标或包版本时，集中到共享 Directory.Build 层级中。",
+    "eliminate-redundant-restores": "去除多步骤 .NET 构建中重复的 NuGet 还原，抑制多余还原并处理 --no-restore 报错。不适用于首次还原慢、版本冲突，或尚未定位的整体构建慢（build-perf-baseline）。",
+    "eval-performance": "诊断目标执行前 MSBuild 求值阶段的耗时，如开销大的通配符、深层导入与反复的属性函数。不适用于执行阶段瓶颈（build-perf-diagnostics）或增量重建（incremental-build）。",
+    "extension-points": "定位 MSBuild 导入与挂钩，涵盖 CustomBefore/CustomAfter 与通配符自动导入。",
+    "find-repeated-work-within-one-build": "审计单次 MSBuild 构建内的任务执行次数与批处理开销，找出重复依赖构建和每项目 Exec 等浪费。不适用于求值阶段重复、空转节点、二次构建或跨命令的重复还原。",
+    "including-generated-files": "排查生成文件未被编译或输出收录的问题，处理目标执行时机、求值期通配符与 FileWrites 跟踪。",
+    "incremental-build": "修复增量构建与无操作构建失效的问题，如目标反复执行、缺少输入输出声明和易变输出路径。不适用于首次构建慢（build-perf-baseline）、并行度（build-parallelism）或求值慢（eval-performance）。",
+    "item-management": "处理 MSBuild 项的 Include、Remove、Update、元数据与批处理等具体问题。",
+    "msbuild-antipatterns": "审查项目与构建文件中的 MSBuild 反模式，给出按优先级排序的跨文件问题与改进建议。不适用于明确要求把旧式项目转成 SDK 风格的请求，那走 msbuild-modernization。",
+    "msbuild-modernization": "把传统 MSBuild 项目迁移为 SDK 风格，改用 PackageReference 与隐式文件包含。不适用于已是 SDK 风格的项目、非 .NET 构建系统，或无法迁移的 .NET Framework 项目。",
+    "property-patterns": "诊断并修复项目与共享文件中的 MSBuild 属性缺陷，如条件、默认值、追加覆盖与先后顺序问题。",
+    "resolve-project-references": "解读 MSBuild 摘要中项目引用解析目标的耗时，它包含等待依赖项目构建的时间，不宜直接优化。",
+    "target-authoring": "编写自定义 MSBuild 目标，处理依赖链、BeforeTargets 与输入输出声明。",
+    "troubleshoot-binlog-mcp": "排查 binlog MCP 服务的启动与连接失败，检查工作区 SDK、包源与源码映射配置。",
+    "convert-to-cpm": "把 .NET 项目与解决方案迁移到 NuGet 中心包管理，统一各项目的包版本。",
+    "template-authoring": "从现有项目创建可复用的 dotnet new 模板，并验证 template.json 中的参数与配置。不适用于单独校验已有 template.json（template-validation）或使用现有模板。",
+    "template-comparison": "并排比较两个或多个 dotnet new 模板的参数、支持特性与适用框架，帮助挑选合适的模板。不适用于创建项目（template-instantiation）或编写、校验模板（template-authoring、template-validation）。",
+    "template-discovery": "按项目描述查找合适的 dotnet new 模板，展示模板参数、约束与生成内容，并预填参数。不适用于真正创建项目（template-instantiation）或模板之间的详细对比（template-comparison）。",
+    "template-instantiation": "用校验过的参数和智能默认值从模板创建 dotnet 项目，适配中心包管理并解析最新的 NuGet 版本。不适用于查找模板（template-discovery）或跨参数默认值决策（template-smart-defaults）。",
+    "template-smart-defaults": "在 dotnet new 创建项目时补全跨参数默认值，如框架与 AOT 搭配、认证时保留 HTTPS。不适用于创建项目（template-instantiation）或查找、比较模板（template-discovery、template-comparison）。",
+    "template-validation": "发布前校验自定义 dotnet new 模板，发现缺失字段、参数错误与 shortName 冲突等问题。不适用于查找模板、创建项目，或从现有项目编写模板（template-authoring）。",
+    "assertion-quality": "分析现有测试断言的质量、深度与多样性，识别过浅、恒真、无断言或自我指涉的断言。不适用于直接修复断言或新增用例；能否抓到生产变更走 test-gap-analysis。",
+    "code-testing": "为现有代码编写、补充、修复或强化测试，覆盖回归用例、失败与不稳定测试及覆盖率缺口。不适用于只运行测试、纯审计、框架迁移，或测试卡在缺失的生产代码接缝上。",
+    "code-testing-agent": "code-testing 的旧版兼容别名，本身不是独立技能，显式调用时改用 code-testing。",
+    "code-testing-extensions": "为 code-testing 流程提供按语言划分的扩展参考文件路径。",
+    "coverage-analysis": "解读已提供的 .NET 覆盖率报告，分析行、分支与条件覆盖及覆盖率支撑的风险。不适用于没有覆盖率证据的请求；假想变更存活走 test-gap-analysis，单点 CRAP 走 crap-score。",
+    "crap-score": "计算指定 .NET 方法、类或文件的 CRAP 值，评估改动风险并确定优先测试的目标。不适用于全项目覆盖率与 CRAP 排序（coverage-analysis）或变异分析（test-gap-analysis）。",
+    "detect-static-dependencies": "定位 C# 代码中的 DateTime、File 等静态依赖，判断难以测试处是否已抽象。不适用于生成包装（generate-testability-wrappers）或迁移代码（migrate-static-to-wrapper）。",
+    "filter-syntax": "汇总 VSTest 与 MTP 在 MSTest、NUnit、xUnit、TUnit 下的筛选语法参考。",
+    "find-untested-sources": "用 Roslyn 与 tree-sitter 找出没有对应测试的源文件，并建议测试位置。不适用于真实覆盖率数据、测试优先级、CRAP 评分或给已有测试打分。",
+    "generate-testability-wrappers": "在 C# 代码直接调用静态依赖且无注入点时，生成最小可测试包装并注册依赖注入。不适用于已有可注入抽象的目标；只做审计走 detect-static-dependencies。",
+    "grade-tests": "对指定的单个测试评定 A-F 质量等级并给出改进建议，只做只读分析。不适用于整套审计、改动证据、编写测试或覆盖率。",
+    "migrate-static-to-wrapper": "把 C# 静态调用迁移到 TimeProvider、IFileSystem 等可注入抽象。不适用于寻找静态调用（detect-static-dependencies）或设计新包装（generate-testability-wrappers）。",
+    "mtp-hot-reload": "为 MTP 项目的控制台宿主配置热重载，实现编辑后重跑测试的循环。",
+    "platform-detection": "识别 .NET 项目的测试平台、测试框架、命令模式与项目系统类型。",
+    "run-tests": "为 .NET 测试选择与仓库兼容的运行命令和筛选语法，涵盖 MSTest、xUnit、NUnit、TUnit。不适用于仅识别平台（platform-detection）、编写测试、解读覆盖率报告或热重载循环。",
+    "scaffold-dotnet-test-project": "创建或修复 .NET 测试项目，使其被解决方案与 CI 正确发现并连接生产项目引用。",
+    "test-analysis-extensions": "提供测试分析类技能所需的各语言框架参考文件路径，供查找断言与坏味道规则。",
+    "test-anti-patterns": "审查测试文件或测试套件，输出按严重程度排序的诊断报告。不适用于直接改写测试或新增用例；断言度量走 assertion-quality。",
+    "test-gap-analysis": "用伪变异分析找出测试会漏掉的调用方可见行为变化，并指出覆盖盲区。不适用于已定改动的证据核验（test-value-evidence）、覆盖率（coverage-analysis）与 CRAP（crap-score）。",
+    "test-smell-detection": "按 testsmells.org 的 19 类学术测试坏味道分类，审计并评级现有测试。不适用于快速实用审查（test-anti-patterns）、编写测试或覆盖率统计。",
+    "test-tagging": "按标准 trait 对现有测试分类标注，并统计各类测试的分布情况。不适用于审查测试质量、覆盖率、CRAP、变异分析或新增用例。",
+    "test-value-evidence": "针对已确定的改动或 PR，评估测试能否检出修复前的行为并给出红绿证据。不适用于尚未确定改动时的假想变异分析，那是 test-gap-analysis。",
+    "testability-obstacle": "当测试必须改动生产代码时，为 DateTime、File 等静态依赖找最小可测试接缝。不适用于批量迁移、已可注入的代码，或用户已指定抽象时的迁移（migrate-static-to-wrapper）。",
+    "writing-mstest-tests": "修正、更新或解释现有 MSTest 测试与配置，覆盖断言、生命周期和超时等要点。不适用于设计新用例、只写报告、跑测试或框架迁移。",
+    "migrate-mstest-v1v2-to-v3": "把 MSTest v1/v2 项目升级到 v3，处理包引用、断言与配置变更并保留运行器。",
+    "migrate-mstest-v3-to-v4": "把 MSTest 3.x 项目升级到 4.x，解决断言、生命周期与发现行为的破坏性变更。",
+    "migrate-nunit-to-mstest": "将 NUnit 3/4 测试转换为 MSTest v4，替换特性与断言并保留原有运行器。",
+    "migrate-vstest-to-mtp": "把 .NET 测试从 VSTest 迁移到 MTP，转换筛选、日志与覆盖率参数。",
+    "migrate-xunit-to-mstest": "把 xUnit.net v2/v3 测试转换为 MSTest v4，替换特性、断言与夹具并保留运行器。",
+    "migrate-xunit-to-xunit-v3": "把 .NET 测试项目从 xUnit.net v2 迁移到 xunit.v3，并修复 v3 的破坏性变更。",
+    "dotnet-aot-compat": "逐步消除 IL 裁剪与 AOT 分析器警告，让 .NET 项目兼容 Native AOT 与裁剪。",
+    "migrate-dotnet10-to-dotnet11": "把 .NET 10 项目升级到 .NET 11，处理运行时、C# 15 与 EF Core 的破坏性变更。",
+    "migrate-dotnet8-to-dotnet9": "把 .NET 8 项目升级到 .NET 9，处理运行时、C# 13 与 EF Core 的破坏性变更。",
+    "migrate-dotnet9-to-dotnet10": "把 .NET 9 项目升级到 .NET 10，处理运行时、C# 14 与 EF Core 的破坏性变更。",
+    "migrate-nullable-references": "在 C# 项目中启用可空引用类型，并逐个解决 CS86xx 等空值警告。",
+    "thread-abort-migration": "把 .NET Framework 的 Thread.Abort 用法迁移到现代 .NET 的协作式取消。",
+    "winforms-expert": "创建、修改或审查 Windows Forms 应用，仅限请求包含明确的 WinForms 标记。",
+    "process-api-net11": "在 .NET 11 上启动与监管子进程，处理管道死锁、取消、超时与句柄重定向。",
+    "system-text-json-net11": "用 .NET 11 的 System.Text.Json PascalCase 命名策略与泛型类型信息访问器。"
+  }
+}

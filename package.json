@@ -1,0 +1,14 @@
+{
+  "name": "dsh-dotnet-skills-repo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/apply.mjs && node test/localize.mjs && node test/export.mjs",
+    "pack:check": "npm pack --dry-run ./bundle",
+    "configure": "node scripts/configure.mjs"
+  },
+  "devDependencies": {
+    "acorn": "^8.14.0",
+    "yaml": "^2.8.0"
+  }
+}

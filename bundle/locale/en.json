@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": ".NET skills",
+    "description": "Installs the .NET team's agent skills from github.com/dotnet/skills and manages them from a page in the sidebar. Click the stacked-plates icon in the left sidebar to open it: it lists the upstream plugin groups and their skills, shows which groups are installed, and marks the ones upstream has changed since you installed them. Install, update, or remove a group, or use 全部安装 to take everything; the page re-checks upstream over HTTPS and caches the archive it downloads. Upstream ships these skills inside a plugin shell (a manifest plus a C# language-server declaration); this bundle strips that shell and writes only the skills, as ordinary folders under your DeepSeek Harness user skills directory. They are then available in every workspace and every conversation, without a restart, because the shipped filesystem skill provider discovers them like any other skill. The archive is cached per upstream commit under the DeepSeek Harness home, and the install record lives there too. Uninstalling a group deletes exactly the skill folders it installed. Disabling this bundle removes the page and the dotnet_skills tool but leaves installed skills in place."
+  }
+}
